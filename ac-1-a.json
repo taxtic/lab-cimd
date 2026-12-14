@@ -1,0 +1,8 @@
+{
+  "client_id": "https://taxtic.github.io/lab-cimd/ac-1-a.json",
+  "client_name": "Asistente de prueba AC-1 (documento A) - laboratorio",
+  "redirect_uris": ["http://localhost:49152/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
